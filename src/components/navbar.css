@@ -1,0 +1,156 @@
+
+.navbar {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(7, 11, 23, 0.85);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  width: 90%;
+  margin: 0 auto;
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.navbar-logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #f8fafc;
+  letter-spacing: -1.5px;
+}
+
+.navbar-logo span {
+  color: #8b5cf6;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navbar-links a {
+  color: #94a3b8;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #ffffff;
+}
+
+.navbar-resume {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border: 1px solid rgba(139, 92, 246, 0.5);
+  border-radius: 10px;
+  color: #ffffff;
+  background: rgba(139, 92, 246, 0.08);
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.navbar-resume:hover {
+  background: rgba(139, 92, 246, 0.2);
+  border-color: #8b5cf6;
+  transform: translateY(-2px);
+}
+
+.navbar-menu-button {
+  display: none;
+  color: white;
+  background: transparent;
+  border: none;
+  padding: 8px;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+@media (max-width: 850px) {
+  .navbar-links {
+    gap: 18px;
+  }
+
+  .navbar-links a {
+    font-size: 13px;
+  }
+
+  .navbar-container {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 680px) {
+  .navbar-container {
+    min-height: 70px;
+  }
+
+  .navbar-links,
+  .navbar-resume {
+    display: none;
+  }
+
+  .navbar-menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mobile-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    width: 100%;
+    padding: 0 5%;
+    background: #0c1222;
+    transition:
+      max-height 0.35s ease,
+      opacity 0.3s ease,
+      padding 0.3s ease;
+  }
+
+  .mobile-menu-open {
+    max-height: 450px;
+    opacity: 1;
+    padding: 10px 5% 24px;
+    border-top: 1px solid rgba(148, 163, 184, 0.08);
+  }
+
+  .mobile-menu > a {
+    color: #cbd5e1;
+    padding: 15px 4px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+    font-size: 15px;
+  }
+
+  .mobile-menu > a:hover {
+    color: #ffffff;
+  }
+
+  .mobile-resume-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #a78bfa !important;
+  }
+}
