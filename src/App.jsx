@@ -1,9 +1,9 @@
 
-import Navbar from './components/navbar.jsx';
+import Navbar from './components/Navbar.jsx';
 import Hero from './components/hero.jsx';
 import About from './components/about.jsx';
-import Skills from './components/skills.jsx';
-import Projects from './components/projects.jsx';
+import Skills from './components/Skills.jsx';
+import Projects from './components/Projects.jsx';
 import Experience from './components/experience.jsx';
 import Education from './components/education.jsx';
 import Contact from './components/contact.jsx';
