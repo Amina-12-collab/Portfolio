@@ -1,11 +1,11 @@
 
 import { useEffect, useState } from 'react';
 import { ArrowUp } from 'lucide-react';
-import Navbar from './components/Navbar.jsx';
+import Navbar from './components/navbar.jsx';
 import Hero from './components/hero.jsx';
 import About from './components/about.jsx';
-import Skills from './components/Skills.jsx';
-import Projects from './components/Projects.jsx';
+import Skills from './components/skills.jsx';
+import Projects from './components/projects.jsx';
 import Experience from './components/experience.jsx';
 import Education from './components/education.jsx';
 import Highlights from './components/highlights.jsx';
