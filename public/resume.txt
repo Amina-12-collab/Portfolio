@@ -1,0 +1,24 @@
+AMINA BEEVI S
+Python Developer | Machine Learning Engineer
+aminabeevi561@gmail.com
+LinkedIn: linkedin.com/in/amina-beevi-s-69b6ba33a
+GitHub: github.com/Amina-12-collab
+
+PROFILE
+Python and AI developer experienced in machine learning, natural language processing, AI-powered applications and intelligent automation. Skilled in end-to-end project implementation and frontend development, with a focus on practical, technology-driven solutions.
+
+CORE SKILLS
+Python, JavaScript, HTML, CSS, Flask, Django, Machine Learning, NLP, AI Agents, n8n workflow automation, data preprocessing, exploratory data analysis (EDA).
+
+EXPERIENCE
+Technical Lead — Whiteaurax | June 2026–Present
+Associate Software Developer — WhiteTrack Technologies | December 2025–June 2026
+Junior Technical Trainer — WhiteTrack Technologies | June 2025–December 2025
+
+SELECTED PROJECTS
+AI StudyMate — AI learning workflows for study content, quizzes, assessments, and planning; extending with document upload and document-based Q&A.
+Student Performance Prediction — Preprocessing, EDA, feature selection, and machine learning models using study hours, attendance, previous marks, and related factors.
+
+EDUCATION
+B.Sc. Computer Science — University Institute of Technology | 2021–2024
+Higher Secondary Education — GGHSS Cotton Hill | 2019–2021

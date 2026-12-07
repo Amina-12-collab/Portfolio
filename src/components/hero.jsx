@@ -1,17 +1,14 @@
 
 import { motion } from 'framer-motion';
+import { ArrowDown, ArrowUpRight, Code2, Link } from 'lucide-react';
+import ThreeHero from './ThreeHero.jsx';
 import aminaPhoto from '../assets/amina.jpg.jpeg';
 import './Hero.css';
 
 function Hero() {
   return (
     <section className="hero" id="home">
-      <div className="hero-bg-glow hero-bg-glow-one"></div>
-      <div className="hero-bg-glow hero-bg-glow-two"></div>
-
       <div className="hero-container">
-
-        {/* LEFT CONTENT */}
         <motion.div
           className="hero-content"
           initial={{ opacity: 0, x: -40 }}
@@ -19,33 +16,29 @@ function Hero() {
           transition={{ duration: 0.8 }}
         >
 
-          <p className="hero-intro">HELLO, I'M</p>
+          <p className="hero-intro"><span /> PYTHON &amp; AI DEVELOPER</p>
 
-          <h1 className="hero-name">AMINA</h1>
+          <h1 className="hero-name">Amina<br /><span>Beevi S.</span></h1>
 
           <h2 className="hero-role">
-            Beyond Code.
-            <br />
-            <span>Into Intelligence.</span>
+            Python AI Developer<br />
+            <span>Thoughtful software. Intelligent by design.</span>
           </h2>
 
           <p className="hero-description">
-            Python developer passionate about intelligent
-            automation, machine learning and building
-            technology that makes a difference.
+            I create practical digital experiences with Python, machine learning, and modern web technologies—turning complex ideas into useful tools.
           </p>
 
           <div className="hero-buttons">
             <a href="#projects" className="hero-primary-btn">
-              Explore My Work <span>↗</span>
+              View Projects <ArrowUpRight size={16} />
             </a>
 
             <a href="#contact" className="hero-secondary-btn">
-              Let's Connect
+              Contact Me <ArrowUpRight size={16} />
             </a>
           </div>
 
-          {/* GITHUB AND LINKEDIN */}
           <div className="hero-socials">
 
             <a
@@ -53,15 +46,15 @@ function Hero() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              GitHub ↗
+              <Code2 size={17} /> GitHub <ArrowUpRight size={13} />
             </a>
 
             <a
-              href="www.linkedin.com/in/amina-beevi-s-69b6ba33a"
+              href="https://www.linkedin.com/in/amina-beevi-s-69b6ba33a/"
               target="_blank"
               rel="noopener noreferrer"
             >
-              LinkedIn ↗
+              <Link size={17} /> LinkedIn <ArrowUpRight size={13} />
             </a>
 
           </div>
@@ -75,7 +68,6 @@ function Hero() {
 
         </motion.div>
 
-        {/* RIGHT VISUAL */}
         <motion.div
           className="hero-visual"
           initial={{ opacity: 0, scale: 0.85 }}
@@ -83,22 +75,12 @@ function Hero() {
           transition={{ duration: 1 }}
         >
 
-          <div className="hero-ai-glow"></div>
-
-          {/* ORBIT RINGS */}
-          <div className="hero-orbit hero-orbit-one"></div>
-          <div className="hero-orbit hero-orbit-two"></div>
-          <div className="hero-orbit hero-orbit-three"></div>
-
-          {/* YOUR PHOTO */}
+          <ThreeHero />
           <motion.div
             className="hero-portrait-frame"
-            animate={{ y: [0, -12, 0] }}
-            transition={{
-              duration: 5,
-              repeat: Infinity,
-              ease: 'easeInOut',
-            }}
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
           >
             <img
               src={aminaPhoto}
@@ -106,61 +88,16 @@ function Hero() {
               className="hero-portrait"
             />
 
-            <div className="portrait-overlay"></div>
-          </motion.div>
-
-          {/* AI FLOATING CARD */}
-          <motion.div
-            className="hero-float-card ai-float-card"
-            animate={{ y: [0, -10, 0] }}
-            transition={{
-              duration: 4,
-              repeat: Infinity,
-            }}
-          >
-            <div className="float-icon purple-icon">✦</div>
-
-            <div>
-              <strong>Artificial Intelligence</strong>
-              <small>Building Smart Solutions</small>
+            <div className="portrait-caption">
+              <strong>Amina Beevi S</strong>
+              <span>Python · AI · Machine Learning</span>
             </div>
           </motion.div>
-
-          {/* PYTHON FLOATING CARD */}
-          <motion.div
-            className="hero-float-card python-float-card"
-            animate={{ y: [0, 10, 0] }}
-            transition={{
-              duration: 4.5,
-              repeat: Infinity,
-            }}
-          >
-            <div className="float-icon blue-icon">Py</div>
-
-            <div>
-              <strong>Python Developer</strong>
-              <small>Code · Create · Innovate</small>
-            </div>
-          </motion.div>
-
-          {/* PARTICLES */}
-          <div className="hero-particle particle-one"></div>
-          <div className="hero-particle particle-two"></div>
-          <div className="hero-particle particle-three"></div>
-
-          {/* VISUAL LABEL */}
-          <div className="hero-visual-caption">
-            <span></span>
-            INNOVATION THROUGH TECHNOLOGY
-          </div>
-
         </motion.div>
       </div>
 
-      {/* SCROLL INDICATOR */}
       <a href="#about" className="hero-scroll">
-        <span className="scroll-mouse"></span>
-        Scroll to explore
+        <span>SCROLL TO EXPLORE</span> <ArrowDown size={14} />
       </a>
 
     </section>

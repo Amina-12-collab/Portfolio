@@ -37,23 +37,15 @@ function About() {
             </h3>
 
             <p>
-              I'm a Python and AI Developer passionate about
-              creating meaningful digital solutions using
-              programming, artificial intelligence and modern
-              web technologies.
+              I am a Python developer working across machine learning, AI-powered applications, and intelligent automation. I enjoy making technology useful, clear, and approachable.
             </p>
 
             <p>
-              My journey involves developing AI-powered
-              applications, exploring machine learning,
-              working with language models and building
-              user-friendly web applications.
+              I completed a B.Sc. in Computer Science at the University Institute of Technology. My career has taken me from technical training into software development and technical leadership.
             </p>
 
             <p>
-              I enjoy transforming ideas into practical
-              projects, continuously learning new technologies
-              and solving real-world problems through code.
+              I am especially interested in AI agents, language models, retrieval workflows, and the ways emerging tools can support everyday work and learning.
             </p>
           </motion.div>
 

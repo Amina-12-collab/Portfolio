@@ -1,9 +1,10 @@
 
-import { useState } from 'react';
 import { motion } from 'framer-motion';
+import { useState } from 'react';
 import './Contact.css';
 
 function Contact() {
+  const [submitted, setSubmitted] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -12,6 +13,7 @@ function Contact() {
   });
 
   const handleChange = (e) => {
+    setSubmitted(false);
     setFormData({
       ...formData,
       [e.target.name]: e.target.value,
@@ -21,7 +23,7 @@ function Contact() {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const emailAddress = 'your-email@example.com';
+    const emailAddress = 'aminabeevi561@gmail.com';
 
     const emailBody = `
 Name: ${formData.name}
@@ -36,6 +38,7 @@ ${formData.message}
     )}&body=${encodeURIComponent(emailBody)}`;
 
     window.location.href = mailtoLink;
+    setSubmitted(true);
   };
 
   return (
@@ -74,7 +77,7 @@ ${formData.message}
             </p>
 
             <a
-              href="mailto:your-email@example.com"
+              href="mailto:aminabeevi561@gmail.com"
               className="contact-info-item"
             >
               <div className="contact-info-icon">@</div>
@@ -86,7 +89,7 @@ ${formData.message}
             </a>
 
             <a
-              href="https://www.linkedin.com/"
+              href="https://www.linkedin.com/in/amina-beevi-s-69b6ba33a/"
               target="_blank"
               rel="noreferrer"
               className="contact-info-item"
@@ -180,9 +183,8 @@ ${formData.message}
                 Send Message <span>↗</span>
               </button>
 
-              <p className="contact-form-note">
-                This form opens your default email application
-                to send your message.
+              <p className="contact-form-note" role="status">
+                {submitted ? 'Your email app should open with the message ready to send.' : 'Your email app will open with your message ready to send.'}
               </p>
             </form>
           </motion.div>

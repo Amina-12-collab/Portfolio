@@ -5,26 +5,26 @@ import './Experience.css';
 const experiences = [
   {
     role: 'Technical Lead',
-    company: 'WhiteauraX',
-    period: 'Present',
+    company: 'Whiteaurax',
+    period: 'June 2026 – Present',
     description:
-      'Leading technical training activities, monitoring student progress, coordinating batch activities and guiding students through technical learning and projects.',
-    skills: ['Technical Mentoring', 'AI', 'Python', 'Project Guidance'],
+      'Leading end-to-end Python, machine learning, and AI projects, designing automation workflows with n8n, and coordinating planning, task allocation, development, and delivery.',
+    skills: ['Python', 'Machine Learning', 'AI', 'n8n', 'Project Leadership'],
   },
   {
     role: 'Associate Software Developer',
-    company: 'White Track Technologies',
-    period: 'Development Experience',
+    company: 'WhiteTrack Technologies',
+    period: 'December 2025 – June 2026',
     description:
-      'Worked on web applications, AI-based projects and software development using Python, Flask, machine learning and modern development tools.',
-    skills: ['Python', 'Flask', 'AI', 'Web Development'],
+      'Built Python applications and machine learning models for prediction, classification, and data analysis. Developed AI agents and n8n workflows, with frontend interfaces in HTML, CSS, and JavaScript.',
+    skills: ['Python', 'Machine Learning', 'AI Agents', 'n8n', 'JavaScript'],
   },
   {
     role: 'Junior Technical Trainer',
-    company: 'White Track Technologies',
-    period: 'Technical Training',
+    company: 'WhiteTrack Technologies',
+    period: 'June 2025 – December 2025',
     description:
-      'Delivered technical sessions, prepared learning materials, conducted practical coding sessions and supported students in understanding programming concepts.',
+      'Delivered Python training with hands-on coding exercises, helped students strengthen programming logic and problem-solving, and prepared course materials and assignments.',
     skills: ['Python', 'SQL', 'HTML', 'Teaching'],
   },
 ];

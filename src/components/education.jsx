@@ -7,10 +7,17 @@ const educationData = [
     degree: 'Bachelor of Science in Computer Science',
     institution: 'University Institute of Technology',
     location: 'Kuravankonam',
-    year: '2024',
+    year: '2021 – 2024',
     description:
       'Graduated with a foundation in computer science, programming, software development and computer technologies.',
     tags: ['Computer Science', 'Programming', 'Software Development'],
+  },
+  {
+    degree: 'Higher Secondary Education',
+    institution: 'GGHSS Cotton Hill',
+    year: '2019 – 2021',
+    description: 'Completed higher secondary education at GGHSS Cotton Hill.',
+    tags: ['Higher Secondary Education'],
   },
 ];
 
@@ -62,9 +69,7 @@ function Education() {
 
                 <h4>{education.institution}</h4>
 
-                <p className="education-location">
-                  {education.location}
-                </p>
+                {education.location && <p className="education-location">{education.location}</p>}
 
                 <p className="education-description">
                   {education.description}

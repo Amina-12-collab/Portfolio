@@ -36,12 +36,13 @@ function Footer() {
             <a href="#projects">Projects</a>
             <a href="#experience">Experience</a>
             <a href="#education">Education</a>
+            <a href="#highlights">Highlights</a>
             <a href="#contact">Contact</a>
           </div>
 
           <div className="footer-socials">
             <a
-              href="https://github.com/"
+              href="https://github.com/Amina-12-collab"
               target="_blank"
               rel="noreferrer"
             >
@@ -49,14 +50,14 @@ function Footer() {
             </a>
 
             <a
-              href="https://linkedin.com/"
+              href="https://www.linkedin.com/in/amina-beevi-s-69b6ba33a/"
               target="_blank"
               rel="noreferrer"
             >
               LinkedIn ↗
             </a>
 
-            <a href="mailto:your-email@example.com">
+            <a href="mailto:aminabeevi561@gmail.com">
               Email ↗
             </a>
           </div>
