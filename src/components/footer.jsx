@@ -1,6 +1,6 @@
 
 import { motion } from 'framer-motion';
-import './Footer.css';
+import './footer.css';
 
 function Footer() {
   const scrollToTop = () => {

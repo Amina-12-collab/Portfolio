@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { ArrowDown, ArrowUpRight, Code2, Link } from 'lucide-react';
 import ThreeHero from './ThreeHero.jsx';
 import aminaPhoto from '../assets/amina.jpg.jpeg';
-import './Hero.css';
+import './hero.css';
 
 function Hero() {
   return (

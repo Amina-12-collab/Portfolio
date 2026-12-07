@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Code2, PanelsTopLeft, Sparkles, Workflow, Wrench } from 'lucide-react';
-import './Skills.css';
+import './skills.css';
 
 const skillGroups = [
   { title: 'Programming', number: '01', icon: Code2, skills: ['Python', 'JavaScript'] },

@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 import { Menu, X, ArrowUpRight, Sun, Moon } from 'lucide-react';
 import { motion } from 'framer-motion';
-import './Navbar.css';
+import './navbar.css';
 
 const navLinks = [
   { name: 'About', href: '#about' },
