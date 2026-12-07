@@ -1,7 +1,7 @@
 
 import { motion } from 'framer-motion';
 import { useState } from 'react';
-import './Contact.css';
+import './contact.css';
 
 function Contact() {
   const [submitted, setSubmitted] = useState(false);

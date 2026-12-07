@@ -1,6 +1,6 @@
 
 import { motion } from 'framer-motion';
-import './Education.css';
+import './education.css';
 
 const educationData = [
   {

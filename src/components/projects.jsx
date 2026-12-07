@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowUpRight, Code2 } from 'lucide-react';
-import './Projects.css';
+import './projects.css';
 
 const github = 'https://github.com/Amina-12-collab';
 const projects = [

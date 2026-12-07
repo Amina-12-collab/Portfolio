@@ -1,6 +1,6 @@
 
 import { motion } from 'framer-motion';
-import './Experience.css';
+import './experience.css';
 
 const experiences = [
   {
