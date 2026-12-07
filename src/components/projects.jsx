@@ -35,6 +35,13 @@ const projects = [
     technologies: ['Python', 'Flask', 'LLM'], details: 'This project appears in the existing portfolio. A dedicated public repository or live demo was not identified, so the link goes to the GitHub profile.',
     repository: github, visual: 'A focused conversational interface', profileOnly: true,
   },
+  {
+    number: '06', slug: 'customer-support', title: 'AI Customer Support Agent', category: 'AI Automation',
+    description: 'An AI-powered customer support chatbot that automates customer interactions and provides intelligent responses through n8n workflows.',
+    technologies: ['HTML5', 'CSS3', 'JavaScript', 'n8n', 'AI Language Model', 'Webhooks'],
+    details: 'Features include AI-powered customer query handling, automated responses, an interactive chatbot interface, n8n workflow automation, and webhook-based communication.',
+    repository: `${github}/AI-Customer-Support-Agent`, primaryLabel: 'GitHub', image: '/images/ai-support-chat-preview.svg', liveDemo: '',
+  },
 ];
 const filters = ['All', ...new Set([...projects.map((project) => project.category), ...projects.flatMap((project) => project.technologies)])];
 
@@ -56,15 +63,17 @@ function Projects() {
         </div>
         <div className="projects-list">
           {visibleProjects.map((project, index) => (
-            <motion.article className="project-row" key={project.slug} layout initial={{ opacity: 0, y: 14 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.32, delay: index * 0.035 }}>
+            <motion.article className={`project-row${project.image ? ' project-row-with-preview' : ''}`} key={project.slug} layout initial={{ opacity: 0, y: 14 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.32, delay: index * 0.035 }}>
               <span className="project-row-number">{project.number}</span>
               <div className="project-row-main">
                 <div className="project-card-meta"><span>{project.category}</span></div>
                 <h3>{project.title}</h3><p>{project.description}</p>
               </div>
-              <div className="project-row-stack"><span className="project-row-label">TECHNOLOGIES</span><div className="project-tech">{project.technologies.map((tech) => <span key={tech}>{tech}</span>)}</div></div>
+              {project.image ? <div className="project-row-preview"><img src={project.image} alt="Illustrative preview of a customer support chat interface" loading="lazy" /></div> : <div className="project-row-stack"><span className="project-row-label">TECHNOLOGIES</span><div className="project-tech">{project.technologies.map((tech) => <span key={tech}>{tech}</span>)}</div></div>}
+              {project.image && <div className="project-row-feature-tags"><span className="project-row-label">TECHNOLOGIES</span><div className="project-tech">{project.technologies.map((tech) => <span key={tech}>{tech}</span>)}</div></div>}
               <div className="project-actions">
-                <a href={project.repository} target="_blank" rel="noopener noreferrer" aria-label={`${project.profileOnly ? 'View GitHub profile for' : 'View source repository for'} ${project.title}`}><Code2 size={15} /> {project.profileOnly ? 'GitHub' : 'Source'} <ArrowUpRight size={14} /></a>
+                <a href={project.repository} target="_blank" rel="noopener noreferrer" aria-label={`${project.profileOnly ? 'View GitHub profile for' : 'View source repository for'} ${project.title}`}><Code2 size={15} /> {project.primaryLabel || (project.profileOnly ? 'GitHub' : 'Source')} <ArrowUpRight size={14} /></a>
+                {project.image && (project.liveDemo ? <a href={project.liveDemo} target="_blank" rel="noopener noreferrer">Live demo <ArrowUpRight size={14} /></a> : <button type="button" disabled title="A live demo link has not been provided">Live demo</button>)}
                 <button onClick={() => setSelectedProject(project)} aria-label={`View details for ${project.title}`}>Details</button>
               </div>
               <span className="project-demo-note">Live demo not listed</span>

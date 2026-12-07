@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" rx="18" fill="#101A2A"/>
+  <rect x="1" y="1" width="638" height="358" rx="17" stroke="#8DA6C3" stroke-opacity=".2"/>
+  <rect x="18" y="18" width="604" height="324" rx="12" fill="#121F32" stroke="#8DA6C3" stroke-opacity=".16"/>
+  <path d="M18 30a12 12 0 0 1 12-12h580a12 12 0 0 1 12 12v34H18V30Z" fill="#17263A"/>
+  <circle cx="39" cy="40" r="4" fill="#F08B83"/><circle cx="54" cy="40" r="4" fill="#E6C47E"/><circle cx="69" cy="40" r="4" fill="#75C5A5"/>
+  <text x="91" y="44" fill="#9FB1C8" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">SUPPORT DESK</text>
+  <rect x="34" y="84" width="176" height="232" rx="9" fill="#101A2A"/>
+  <text x="51" y="108" fill="#E7EDF6" font-family="Arial,sans-serif" font-size="12" font-weight="600">Conversations</text>
+  <rect x="46" y="122" width="152" height="53" rx="7" fill="#1C2C42"/>
+  <circle cx="63" cy="141" r="9" fill="#315FBA"/><path d="M59 141h8m-4-4v8" stroke="#DCE9FA" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="79" y="141" fill="#DCE5F1" font-family="Arial,sans-serif" font-size="9">Order question</text>
+  <text x="79" y="156" fill="#8093AC" font-family="Arial,sans-serif" font-size="8">How can I track my order?</text>
+  <path d="M52 193h111M52 211h130M52 229h92" stroke="#52647B" stroke-opacity=".4" stroke-width="5" stroke-linecap="round"/>
+  <path d="M52 264h122M52 282h101" stroke="#52647B" stroke-opacity=".28" stroke-width="5" stroke-linecap="round"/>
+  <rect x="224" y="84" width="380" height="232" rx="9" fill="#0E1827"/>
+  <text x="246" y="109" fill="#E7EDF6" font-family="Arial,sans-serif" font-size="12" font-weight="600">Customer support</text>
+  <circle cx="575" cy="105" r="4" fill="#68C7BD"/><text x="543" y="109" fill="#91A6BD" font-family="Arial,sans-serif" font-size="8" text-anchor="end">ONLINE</text>
+  <rect x="246" y="128" width="214" height="47" rx="8" fill="#1A2A3F"/>
+  <text x="260" y="147" fill="#C6D2E2" font-family="Arial,sans-serif" font-size="9">Hi, I need help tracking my order.</text>
+  <text x="260" y="162" fill="#8295AC" font-family="Arial,sans-serif" font-size="8">Order #4821</text>
+  <rect x="354" y="188" width="227" height="63" rx="8" fill="#1D3550" stroke="#77A9F8" stroke-opacity=".2"/>
+  <text x="369" y="208" fill="#E3ECF7" font-family="Arial,sans-serif" font-size="9">I can help with that. Your order is</text>
+  <text x="369" y="223" fill="#E3ECF7" font-family="Arial,sans-serif" font-size="9">being prepared. Would you like the</text>
+  <text x="369" y="238" fill="#E3ECF7" font-family="Arial,sans-serif" font-size="9">latest delivery update?</text>
+  <rect x="246" y="273" width="336" height="28" rx="7" fill="#17263A" stroke="#8DA6C3" stroke-opacity=".18"/>
+  <text x="260" y="291" fill="#72859C" font-family="Arial,sans-serif" font-size="8">Type a message...</text>
+  <circle cx="564" cy="287" r="9" fill="#315FBA"/><path d="m561 287 6 0m-2-3 3 3-3 3" stroke="#F4F7FB" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
